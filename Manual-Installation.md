@@ -8,6 +8,6 @@ You can also use pip for this and only do manual dependency installation: `pip i
 
 ## 2. Install Dependencies
 
-* [vs-mlrt with TensorRT](https://github.com/AmusementClub/vs-mlrt) *(optional, only for tensorrt backend)*
+* [vs-mlrt with vstrt](https://github.com/AmusementClub/vs-mlrt) *(optional, only for tensorrt backend)*
 * [PyTorch with CUDA](https://pytorch.org/get-started/locally/) *(optional, only for cpu/cuda backend)*
 * `pip install numpy cuda-python`
